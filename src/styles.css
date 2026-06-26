@@ -1,0 +1,139 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Radha's design system — luxury Indian hospitality */
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-burgundy: var(--burgundy);
+  --color-burgundy-deep: var(--burgundy-deep);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-cocoa: var(--cocoa);
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Brand palette */
+  --burgundy: oklch(0.32 0.12 18);            /* deep burgundy */
+  --burgundy-deep: oklch(0.22 0.09 20);       /* nearly black-cherry */
+  --gold: oklch(0.78 0.13 80);                /* rich gold */
+  --gold-soft: oklch(0.88 0.08 85);
+  --cream: oklch(0.97 0.018 80);              /* cream white */
+  --ink: oklch(0.16 0.01 60);                 /* elegant near-black */
+  --cocoa: oklch(0.28 0.03 50);               /* dark brown */
+
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--ink);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--ink);
+  --primary: var(--burgundy);
+  --primary-foreground: var(--cream);
+  --secondary: var(--gold);
+  --secondary-foreground: var(--burgundy-deep);
+  --muted: oklch(0.94 0.012 80);
+  --muted-foreground: oklch(0.42 0.02 60);
+  --accent: var(--gold);
+  --accent-foreground: var(--burgundy-deep);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.88 0.02 80);
+  --input: oklch(0.9 0.02 80);
+  --ring: var(--gold);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,h2,h3,h4 { font-family: var(--font-display); letter-spacing: -0.01em; }
+}
+
+@utility text-display { font-family: var(--font-display); }
+@utility gold-divider {
+  display: inline-flex; align-items: center; gap: 0.75rem;
+  color: var(--color-gold);
+  font-family: var(--font-sans); font-size: 0.75rem; letter-spacing: 0.32em;
+  text-transform: uppercase;
+  &::before, &::after {
+    content: ""; height: 1px; width: 2.5rem; background: var(--color-gold);
+  }
+}
+@utility btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.5rem; padding: 0.95rem 1.75rem; border-radius: 9999px;
+  background: var(--color-burgundy); color: var(--color-cream);
+  font-weight: 500; letter-spacing: 0.04em; font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: transform .3s ease, box-shadow .3s ease, background .3s ease;
+  box-shadow: 0 10px 30px -12px oklch(0.32 0.12 18 / 0.45);
+  &:hover { background: var(--color-burgundy-deep); transform: translateY(-2px); box-shadow: 0 18px 40px -14px oklch(0.32 0.12 18 / 0.55); }
+}
+@utility btn-gold {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.5rem; padding: 0.95rem 1.75rem; border-radius: 9999px;
+  background: var(--color-gold); color: var(--color-burgundy-deep);
+  font-weight: 600; letter-spacing: 0.04em; font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: transform .3s ease, box-shadow .3s ease, background .3s ease;
+  box-shadow: 0 10px 30px -12px oklch(0.78 0.13 80 / 0.55);
+  &:hover { background: var(--color-gold-soft); transform: translateY(-2px); }
+}
+@utility btn-outline-gold {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.5rem; padding: 0.95rem 1.75rem; border-radius: 9999px;
+  border: 1.5px solid var(--color-gold); color: var(--color-gold);
+  font-weight: 500; letter-spacing: 0.04em; font-size: 0.9rem;
+  text-transform: uppercase; background: transparent;
+  transition: background .3s ease, color .3s ease;
+  &:hover { background: var(--color-gold); color: var(--color-burgundy-deep); }
+}
+
+@keyframes float-in {
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@utility float-in { animation: float-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes shimmer {
+  0%,100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+@utility shimmer { animation: shimmer 2.4s ease-in-out infinite; }
