@@ -3,13 +3,13 @@ import { useMemo, useState, type FormEvent } from "react";
 import { menu, type MenuItem } from "@/data/menu";
 import { siteConfig, buildWhatsAppLink } from "@/config/site";
 
-import logoAsset from "@/assets/logo.png.asset.json";
-import exteriorAsset from "@/assets/exterior.jpg.asset.json";
-import barAsset from "@/assets/bar.jpg.asset.json";
-import wavesAsset from "@/assets/interior-waves.jpg.asset.json";
-import stoneAsset from "@/assets/interior-stone.jpg.asset.json";
-import patioAsset from "@/assets/patio.jpg.asset.json";
-import ownerAsset from "@/assets/owner.jpg.asset.json";
+const logoAsset = { url: "/images/logo.png" };
+const exteriorAsset = { url: "/images/exterior.jpg" };
+const barAsset = { url: "/images/bar.jpg" };
+const wavesAsset = { url: "/images/interior-waves.jpg" };
+const stoneAsset = { url: "/images/interior-stone.jpg" };
+const patioAsset = { url: "/images/patio.jpg" };
+const ownerAsset = { url: "/images/owner.jpg" };
 
 export const Route = createFileRoute("/")({
   head: () => ({
