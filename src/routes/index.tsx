@@ -625,7 +625,7 @@ function Footer() {
         </div>
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-cream/10 pt-6 text-xs text-cream/60 md:flex-row">
           <p>© {new Date().getFullYear()} Radha's Indian Restaurant &amp; Bar. All rights reserved.</p>
-          <p className="tracking-[0.35em] text-gold uppercase">Developed by Kidus</p>
+          <p className="text-xs text-cream/60">Developed by <a href="https://t.me/Kidusman16" target="_blank" rel="noreferrer" className="text-gold transition hover:underline">Kidus</a></p>
         </div>
       </div>
     </footer>
