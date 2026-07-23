@@ -486,7 +486,7 @@ Please confirm my reservation.`;
           <ul className="mt-8 space-y-3 text-sm text-cream/85">
             <li>🕘 Open daily, 9:00 AM – 11:00 PM</li>
             <li>📍 {siteConfig.address}</li>
-            <li>📞 {siteConfig.phoneDisplay}</li>
+            <li>📞 {siteConfig.phoneDisplay} · {siteConfig.phoneDisplay2}</li>
             <li>🌿 Outdoor seating &amp; great cocktails</li>
           </ul>
         </div>
@@ -539,6 +539,7 @@ function ContactSection() {
           <div className="mt-8 space-y-5 text-sm">
             <Info label="Address" value={siteConfig.address} href={siteConfig.mapsUrl} />
             <Info label="Phone" value={siteConfig.phoneDisplay} href={`tel:${siteConfig.phoneTel}`} />
+            <Info label="Phone" value={siteConfig.phoneDisplay2} href={`tel:${siteConfig.phoneTel2}`} />
             <Info label="Email" value={siteConfig.email} href={`mailto:${siteConfig.email}`} />
             <div>
               <div className="text-[11px] uppercase tracking-[0.25em] text-foreground/55">Hours</div>
@@ -611,6 +612,7 @@ function Footer() {
             <ul className="mt-4 space-y-2 text-sm">
               <li>{siteConfig.address}</li>
               <li><a href={`tel:${siteConfig.phoneTel}`} className="hover:text-gold">{siteConfig.phoneDisplay}</a></li>
+              <li><a href={`tel:${siteConfig.phoneTel2}`} className="hover:text-gold">{siteConfig.phoneDisplay2}</a></li>
               <li><a href={`mailto:${siteConfig.email}`} className="hover:text-gold">{siteConfig.email}</a></li>
             </ul>
           </div>

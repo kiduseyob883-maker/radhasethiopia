@@ -7,7 +7,9 @@ export const siteConfig = {
     "Traditional Indian flavors, exceptional hospitality, and unforgettable moments at Bole Japan, Addis Ababa.",
   // Phone & WhatsApp — change this number to update everywhere on the site.
   phoneDisplay: "+251 97 433 4455",
+  phoneDisplay2: "+251 97 433 3444",
   phoneTel: "+251974334455",
+  phoneTel2: "+251974333444",
   whatsappNumber: "251974334455", // E.164 without '+' for wa.me links
   email: "radhasindianrestaurant@gmail.com",
   address: "Bole Japan, Addis Ababa, Ethiopia",
