@@ -1,6 +1,6 @@
 // Auto-generated from https://public.takeaseat.io official menu API.
 export type MenuPrice = { size: string; price: string };
-export type MenuItem = { name: string; description: string; image: string; prices: MenuPrice[]; featured?: boolean };
+export type MenuItem = { name: string; description: string; image?: string; prices: MenuPrice[]; featured?: boolean };
 export type MenuCategory = { name: string; items: MenuItem[] };
 
 export const DRINK_CATEGORIES = new Set<string>([
@@ -36,9 +36,9 @@ export const menu: MenuCategory[] = [
         ]
       },
       {
-        "name": "Hot and Sour Soup",
+        "name": "Chicken Hot and Sour Soup",
         "description": "A bold, tangy broth brimming with vegetables, spices and a touch of heat-perfectly balanced to awaken the senses'",
-        "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/hot%20and%20sour%20soup.jpg",
+        "image": "/images/hot-and-sour-soup.jpg",
         "featured": false,
         "prices": [
           {
@@ -48,9 +48,9 @@ export const menu: MenuCategory[] = [
         ]
       },
       {
-        "name": "Veg Manchow Soup",
+        "name": "Veg Machewu Soup",
         "description": "A spicy Indo-chinese soup packed with crunchy vegetables, bold flavors, and crispy noodles-fiery, savory and irresistibly satisfying.",
-        "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/veg%20manchow%20soup.jpg",
+        "image": "/images/veg-manchow-soup.jpg",
         "featured": false,
         "prices": [
           {
@@ -65,7 +65,7 @@ export const menu: MenuCategory[] = [
     "name": "Soups — Non-Vegetarian",
     "items": [
       {
-        "name": "Chicken Hot & Sour Soup",
+        "name": "Chicken Hot and Sour Soup",
         "description": "A zesty fusion of shredded chicken, bold spices, and tangy notes— fiery, savory, and packed with invigorating warmth.",
         "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/cheaken%20hot%20and%20sour.jpeg",
         "featured": false,
@@ -322,7 +322,7 @@ export const menu: MenuCategory[] = [
       {
         "name": "Peanut Masala",
         "description": "Crunchy peanuts tossed with onions, tomatoes, green chilies,  lemon juice, and spices—zesty, nutty, and full of street-style bite.",
-        "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/peanut%20masala.jpeg",
+        "image": "/images/peanut-masala.jpg",
         "featured": false,
         "prices": [
           {
@@ -418,7 +418,6 @@ export const menu: MenuCategory[] = [
       {
         "name": "Veg Platter",
         "description": "An indulgent sampler featuring grilled paneer tikkas, crispy pakodas,  savory chaats, and spiced kebabs—a colorful feast of vegetarian favorites.",
-        "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/veg%20platter.jpeg",
         "featured": false,
         "prices": [
           {
@@ -1146,7 +1145,7 @@ export const menu: MenuCategory[] = [
       {
         "name": "Tawa Chicken",
         "description": "Juicy chicken pieces marinated in spices and seared on a hot griddle  with onions, tomatoes, and green chilies — smoky, bold, and bursting  with street-style flavor in every bite.",
-        "image": "https://public.takeaseat.io/restaurants/a0e8ae43-45c5-4c79-988e-a8649f874b61/images/tawa%20chicken.jpg",
+        "image": "/images/tawa-chicken.jpg",
         "featured": false,
         "prices": [
           {
