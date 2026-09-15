@@ -108,13 +108,13 @@ function Hero() {
       <img src={barAsset.url} alt="Radha's premium bar atmosphere" className="absolute inset-0 h-full w-full object-cover" loading="eager" />
       <div className="absolute inset-0 bg-gradient-to-b from-burgundy-deep/85 via-burgundy-deep/70 to-burgundy-deep/95" />
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-5xl flex-col items-center justify-center px-6 pb-16 pt-32 text-center text-cream">
-        <span className="gold-divider float-in">Est. Bole Japan · Addis Ababa</span>
+        <span className="gold-divider float-in whitespace-nowrap">Bole Japan · Addis Ababa</span>
         <h1 className="float-in mt-6 text-display text-4xl leading-[1.05] sm:text-6xl md:text-7xl">
           Authentic Indian Cuisine<br />
           <span className="text-gold italic">&amp; Premium Dining Experience</span>
         </h1>
         <p className="float-in mx-auto mt-6 max-w-2xl text-base text-cream/85 md:text-lg">
-          Traditional flavors, exceptional hospitality, and unforgettable moments — crafted by our chefs and served with warmth in the heart of Addis Ababa.
+          Traditional flavors, exceptional hospitality and unforgettable moments — crafted by our chefs and served with warmth, in the heart of Addis Ababa.
         </p>
         <div className="float-in mt-10 flex flex-wrap items-center justify-center gap-4">
           <a href="#menu" className="btn-gold">Explore Menu</a>
@@ -141,7 +141,7 @@ function AboutSection() {
         <div>
           <span className="gold-divider">Our Story</span>
           <h2 className="mt-5 text-display text-4xl text-burgundy md:text-5xl">
-            A heritage of flavor,<br /> served with grace.
+            A heritage of flavor<br /> served with grace.
           </h2>
           <p className="mt-6 text-base leading-relaxed text-foreground/80">
             Radha's is a celebration of India's centuries-old culinary heritage, brought to life by master chefs who treat every spice as a story. From the smoky depths of our tandoor to the slow-simmered curries of the North and the coastal seafood of the South, every dish is built on premium ingredients and traditional technique.
@@ -172,7 +172,7 @@ function Stat({ n, l }: { n: string; l: string }) {
 function SignatureSection() {
   const tiles = [
     { title: "Family Dining", body: "Generous platters and warm service that turn every meal into a celebration with the people you love.", img: stoneAsset.url },
-    { title: "Special Occasions", body: "Birthdays, anniversaries, business dinners — let our team curate a menu and ambience that match your moment.", img: wavesAsset.url },
+    { title: "Special Occasions", body: "Birthdays, anniversaries, business dinners — let our team create a menu and ambience that matches your imagination and turns into a memorable moment.", img: wavesAsset.url },
     { title: "Garden & Bar", body: "Linger over premium spirits and signature cocktails on our lush garden patio or beneath the lantern-lit bar.", img: patioAsset.url },
   ];
   return (
@@ -180,7 +180,7 @@ function SignatureSection() {
       <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
         <div className="mx-auto max-w-2xl text-center">
           <span className="gold-divider">The Experience</span>
-          <h2 className="mt-5 text-display text-4xl md:text-5xl">A signature evening, every visit.</h2>
+          <h2 className="mt-5 text-display text-4xl md:text-5xl">A signature evening on every visit.</h2>
         </div>
         <div className="mt-16 grid gap-8 md:grid-cols-3">
           {tiles.map(t => (
@@ -368,7 +368,7 @@ function GallerySection() {
 function WhyUs() {
   const items = [
     { t: "Authentic Recipes", d: "Generations-old recipes from across India, prepared without shortcuts." },
-    { t: "Premium Ingredients", d: "Hand-picked spices, fresh produce and quality proteins, every day." },
+    { t: "Premium Ingredients", d: "Hand-picked spices, fresh produces and quality proteins, every day." },
     { t: "Professional Chefs", d: "A team led by master chefs trained in regional Indian cuisines." },
     { t: "Elegant Atmosphere", d: "Warm lighting, refined décor, and a garden patio for every mood." },
     { t: "Outstanding Hospitality", d: "A team that welcomes you like family and remembers your favorites." },
@@ -379,7 +379,7 @@ function WhyUs() {
       <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
         <div className="mx-auto max-w-2xl text-center">
           <span className="gold-divider">Why Choose Radha's</span>
-          <h2 className="mt-5 text-display text-4xl md:text-5xl">Six reasons our guests return.</h2>
+          <h2 className="mt-5 text-display text-4xl md:text-5xl">Six reasons why our guests return.</h2>
         </div>
         <div className="mt-14 grid gap-px overflow-hidden rounded-sm bg-gold/20 md:grid-cols-2 lg:grid-cols-3">
           {items.map((i, idx) => (
